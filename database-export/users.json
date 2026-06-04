@@ -1,0 +1,80 @@
+[
+  {
+    "_id": "6a1fda5bb6af6d6fd03f62d6",
+    "firstName": "Angella",
+    "lastName": "Ninsiima",
+    "email": "angella@gmail.com",
+    "password": "$2b$10$RoTzKV/kgxaLh/ap0HPYP..VZ7W9VL.7VlZPEWA/Pijoy6tVEFZh2",
+    "role": "user",
+    "company": null,
+    "isActive": true,
+    "createdAt": "2026-06-03T07:40:11.317Z",
+    "updatedAt": "2026-06-03T07:40:11.317Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a1fdaf7db17a4c1e431eaab",
+    "firstName": "ange",
+    "lastName": "nin",
+    "email": "ange@gmail.com",
+    "password": "$2b$10$KgC8C4bRyB5bdGfjL354KOThY/9RYZ1q7HPYVUv9mzDYKILraOI7a",
+    "role": "admin",
+    "company": null,
+    "isActive": true,
+    "createdAt": "2026-06-03T07:42:47.952Z",
+    "updatedAt": "2026-06-03T08:07:03.419Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a1fdd32db17a4c1e431ebc1",
+    "firstName": "an",
+    "lastName": "nin",
+    "email": "an@gmail.com",
+    "password": "$2b$10$edrHYxxMl0/5Ao.MBPFqBer198roYTdxM8EbdQHgTmKiAdNwwQ46W",
+    "role": "inspector",
+    "company": null,
+    "isActive": true,
+    "createdAt": "2026-06-03T07:52:18.181Z",
+    "updatedAt": "2026-06-03T07:52:18.181Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a1fe56978ac072c3f79f00f",
+    "firstName": "jane",
+    "lastName": "smith",
+    "email": "jane@gmail.com",
+    "password": "$2b$10$eiLMEQ3r0/ugE8HaQ5/zGu0wMLsCfJZMShvPKWqc6XRYfZlY6h4Q.",
+    "role": "inspector",
+    "company": "6a1fdb4adb17a4c1e431eacc",
+    "isActive": true,
+    "createdAt": "2026-06-03T08:27:21.991Z",
+    "updatedAt": "2026-06-03T08:27:21.991Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a1ff1fb339e62b3c7687343",
+    "firstName": "nin",
+    "lastName": "smith",
+    "email": "angellaninsiima22@gmail.com",
+    "password": "$2b$10$QDCgfCPnPNgO5aAiTV5y0.I4heraMt8lZRpb7mJPDdDZY2QsKlxoW",
+    "role": "user",
+    "company": "6a1fdb4adb17a4c1e431eacc",
+    "isActive": true,
+    "createdAt": "2026-06-03T09:20:59.152Z",
+    "updatedAt": "2026-06-03T10:11:05.111Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a1ff68137626dab0190c860",
+    "firstName": "mugisha",
+    "lastName": "benon",
+    "email": "mugisha@gmail.com",
+    "password": "$2b$10$jNC57dJRS2zWKDFBJcpRVeh5wJaa9IPHwN/7ET0aH1I.0cdo31ZxW",
+    "role": "user",
+    "company": "6a1fdb4adb17a4c1e431eacc",
+    "isActive": false,
+    "createdAt": "2026-06-03T09:40:17.625Z",
+    "updatedAt": "2026-06-03T09:55:50.589Z",
+    "__v": 0
+  }
+]

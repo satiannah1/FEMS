@@ -1,0 +1,13 @@
+{
+  "exportedAt": "2026-06-03T10:55:49.135Z",
+  "database": "mongodb://127.0.0.1:27017/fire_extinguisher_db",
+  "collections": {
+    "users": 6,
+    "companies": 1,
+    "fireextinguishers": 2,
+    "inspections": 3,
+    "maintenancelogs": 2,
+    "notifications": 11,
+    "passwordresettokens": 0
+  }
+}

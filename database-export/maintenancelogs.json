@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "6a1fe4d978ac072c3f79efdc",
+    "extinguisher": "6a1fdcafdb17a4c1e431eb83",
+    "company": "6a1fdb4adb17a4c1e431eacc",
+    "inspector": "6a1fdaf7db17a4c1e431eaab",
+    "inspection": null,
+    "actionTaken": "inspected",
+    "dateOfAction": "2026-06-03T00:00:00.000Z",
+    "conditionsNoted": "dates",
+    "maintenanceType": "inspection",
+    "status": "passed",
+    "createdAt": "2026-06-03T08:24:57.235Z",
+    "updatedAt": "2026-06-03T08:24:57.235Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a1fe67a78ac072c3f79f209",
+    "extinguisher": "6a1fe14e8925716e8d60bbc1",
+    "company": "6a1fdb4adb17a4c1e431eacc",
+    "inspector": "6a1fdaf7db17a4c1e431eaab",
+    "inspection": null,
+    "actionTaken": "inspected",
+    "dateOfAction": "2026-06-03T00:00:00.000Z",
+    "conditionsNoted": "date",
+    "maintenanceType": "recharge",
+    "status": "failed",
+    "createdAt": "2026-06-03T08:31:54.517Z",
+    "updatedAt": "2026-06-03T08:31:54.517Z",
+    "__v": 0
+  }
+]

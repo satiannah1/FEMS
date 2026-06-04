@@ -1,0 +1,29 @@
+﻿TWZ Ltd — Fire Extinguisher Real-Time Report
+Generated,2026-06-04T10:16:37.595Z
+Period,Daily
+Range,2026-06-03T22:00:00.000Z to 2026-06-04T10:16:37.591Z
+Requested By,ange nin (admin)
+
+=== EXTINGUISHER STOCK ===
+Metric,Count
+Total in stock,2
+Added in period,0
+Active,1
+Expiring soon,1
+Expired,0
+
+=== INSPECTION STATUS ===
+Status,Count
+Scheduled,0
+Completed,3
+Cancelled,0
+Missed,0
+
+=== EXPIRED EXTINGUISHERS ===
+Serial,Location,Type,Expiry Date,Company
+
+=== INSPECTIONS IN PERIOD ===
+Date,Time,Status,Serial,Location,Company
+
+=== MAINTENANCE HISTORY IN PERIOD ===
+Date,Type,Action,Result,Conditions,Serial,Company,Inspector

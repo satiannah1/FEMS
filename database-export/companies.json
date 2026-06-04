@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "6a1fdb4adb17a4c1e431eacc",
+    "name": "fumi",
+    "registrationId": "456ghj",
+    "address": "Kacyiru,Gasabo",
+    "contactEmail": "fumi@yahoo.com",
+    "phone": "+250 784 865 345",
+    "extinguisherCount": 2,
+    "policeNotifiedAt": null,
+    "policeNotifiedBy": null,
+    "createdAt": "2026-06-03T07:44:10.134Z",
+    "updatedAt": "2026-06-03T08:09:50.551Z",
+    "__v": 0
+  }
+]
